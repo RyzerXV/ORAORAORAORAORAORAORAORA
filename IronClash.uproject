@@ -1,0 +1,15 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.6",
+	"Category": "Games",
+	"Description": "IRON CLASH - 3D fighting game",
+	"Modules": [
+		{ "Name": "IronClash", "Type": "Runtime", "LoadingPhase": "Default" }
+	],
+	"Plugins": [
+		{ "Name": "EnhancedInput", "Enabled": true },
+		{ "Name": "Niagara", "Enabled": true },
+		{ "Name": "MotionWarping", "Enabled": true },
+		{ "Name": "ControlRig", "Enabled": true }
+	]
+}
