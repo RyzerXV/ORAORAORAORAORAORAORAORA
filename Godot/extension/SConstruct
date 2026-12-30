@@ -1,0 +1,14 @@
+import os
+
+godot_cpp = ARGUMENTS.pop("godot_cpp", os.environ.get("GODOT_CPP", "godot-cpp"))
+ARGUMENTS.setdefault("target", "template_release")
+ARGUMENTS.setdefault("build_profile", os.path.abspath("build_profile.json"))
+env = SConscript(os.path.join(godot_cpp, "SConstruct"))
+core = os.path.abspath("../../Source/IronClash")
+env.Append(CPPPATH=[".", core])
+out = "build/" + env["platform"] + "/"
+sources = [env.SharedObject(out + "iron_core", "iron_core.cpp")]
+for folder in ("Core", "Presentation"):
+    for source in Glob(os.path.join(core, folder, "*.cpp")):
+        sources.append(env.SharedObject(out + os.path.splitext(source.name)[0], source))
+Default(env.SharedLibrary("../bin/iron_core.%s.x86_64%s" % (env["platform"], env["SHLIBSUFFIX"]), sources, SHLIBPREFIX=""))

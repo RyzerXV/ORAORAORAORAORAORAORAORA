@@ -1,0 +1,9 @@
+[configuration]
+
+entry_symbol = "iron_core_init"
+compatibility_minimum = "4.5"
+
+[libraries]
+
+windows.x86_64 = "res://bin/iron_core.windows.x86_64.dll"
+linux.x86_64 = "res://bin/iron_core.linux.x86_64.so"

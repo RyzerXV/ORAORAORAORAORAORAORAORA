@@ -9,3 +9,10 @@ Saved/
 *.VC.db
 *.opensdf
 *.suo
+
+# Godot
+Godot/.godot/
+Godot/extension/build/
+Godot/extension/.sconsign.dblite
+!Godot/bin/*.dll
+!Godot/bin/*.so

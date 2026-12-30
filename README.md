@@ -1,12 +1,19 @@
 # IRON CLASH
 
-Game fighting 3D untuk Unreal Engine 5 (Windows, 60 FPS): 8 petarung + 1 bos, 5 arena, mode Arcade, Versus (2 pemain), Versus CPU, Training, dan Survival.
+Game fighting 3D untuk Windows: 8 petarung + 1 bos, 5 arena, mode Arcade, Versus (2 pemain), Versus CPU, Training, dan Survival.
 
-![Pratinjau roster](Docs/preview_roster.jpg)
+![Versi Godot](Docs/godot_screens.jpg)
 
-> Gambar di repo ini **bukan screenshot Unreal**. Gambar dirender di browser dari data pose dan bentuk yang sama dengan yang dipakai game. Pencahayaan di Unreal akan berbeda. Arena: [preview_arenas.jpg](Docs/preview_arenas.jpg).
+Ada dua versi dengan inti pertarungan, petarung, dan AI yang sama:
 
-## Status
+| Versi | Ukuran alat | Status |
+|---|---|---|
+| **Godot 4.5** (`Godot/`), disarankan | sekitar 200 MB | Sudah dijalankan dan dites |
+| **Unreal 5.6** (`Source/`, `Config/`) | 60-100 GB | Belum pernah dikompilasi di Unreal |
+
+Mulai dari [Godot/README.md](Godot/README.md). Sisa halaman ini, selain tabel kontrol, membahas versi Unreal.
+
+## Status versi Unreal
 
 | Bagian | Status |
 |---|---|
@@ -19,7 +26,7 @@ Game fighting 3D untuk Unreal Engine 5 (Windows, 60 FPS): 8 petarung + 1 bos, 5 
 | Efek visual | Partikel mesh dan lampu; Niagara belum dibuat, hook-nya tersedia |
 | Online | Inti rollback ada dan diuji; transport jaringan dan matchmaking belum ada |
 
-## Mulai cepat
+## Mulai cepat versi Unreal
 
 1. Pasang Unreal Engine 5.6 dan Visual Studio 2022 (workload **Game development with C++**).
 2. Klik kanan `IronClash.uproject` > **Generate Visual Studio project files**.
